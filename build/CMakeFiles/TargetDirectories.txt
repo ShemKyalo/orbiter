@@ -1,0 +1,3 @@
+C:/dev/astrosim/Orbiter/build/CMakeFiles/Orbiter.dir
+C:/dev/astrosim/Orbiter/build/CMakeFiles/edit_cache.dir
+C:/dev/astrosim/Orbiter/build/CMakeFiles/rebuild_cache.dir
