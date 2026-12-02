@@ -1,16 +1,4 @@
 # ninja log v7
 12	276	8178358612269840	CMakeFiles/Orbiter.dir/src/glad.c.obj	b6c9e441c8138f9d
-5	638	8178358612189529	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
-644	1048	8178358618583292	Orbiter.exe	e51553002cbb6039
-19	657	8178364334222978	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
-657	885	8178364340602742	Orbiter.exe	e51553002cbb6039
-16	682	8178364480180997	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
-683	918	8178364486834744	Orbiter.exe	e51553002cbb6039
-18	650	8178365063917686	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
-651	875	8178365070237756	Orbiter.exe	e51553002cbb6039
-17	644	8178365193941705	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
-644	874	8178365200218823	Orbiter.exe	e51553002cbb6039
-18	703	8178365724424137	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
-704	952	8178365731287999	Orbiter.exe	e51553002cbb6039
 17	638	8178366014582680	CMakeFiles/Orbiter.dir/src/main.cpp.obj	ac35b9bcdef389c5
 639	861	8178366020788278	Orbiter.exe	e51553002cbb6039
