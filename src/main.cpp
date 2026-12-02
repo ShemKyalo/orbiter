@@ -11,6 +11,7 @@
 int SCREEN_WIDTH = 1200;
 int SCREEN_HEIGHT = 800;
 const char* PROJ_NAME = "Orbiter V1.0";
+
 void framebuffer_size_callback(GLFWwindow* window, int width, int height);
 
 int main() {
@@ -41,6 +42,8 @@ int main() {
 	glfwSetFramebufferSizeCallback(window, framebuffer_size_callback);
 
     glClearColor(0.0f, 0.0f, 0.0f, 1.0f);
+
+	
     while(!glfwWindowShouldClose(window)) {
         glfwPollEvents();
 
