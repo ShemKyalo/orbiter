@@ -16,7 +16,7 @@ enum shaderOptions {
 
     VERTEX_SHADER,
     FRAGMENT_SHADER,
-}
+};
 
 class Shader {
     
@@ -39,6 +39,6 @@ class Shader {
 
     private:
         unsigned int shaderID;
-}
+};
 
 #endif

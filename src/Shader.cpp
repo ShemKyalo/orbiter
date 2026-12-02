@@ -4,13 +4,13 @@
 #include <sstream>
 #include <iostream>
 
-#include ".../include/shader.h"
+#include "shaders/shader.h"
 
 Shader::Shader() {
     shaderID = glCreateProgram();
 }
 
-Shader::loadShader(const char* shaderPath, shaderOptions shaderType) const {
+void Shader::loadShader(const char* shaderPath, shaderOptions shaderType) {
     std::string shaderStr;
     std::ifstream shaderFile;
     std::stringstream shaderStream;
@@ -72,22 +72,22 @@ Shader::loadShader(const char* shaderPath, shaderOptions shaderType) const {
     glDeleteShader(shader);
 }
 
-Shader::useShader() {
+void Shader::useShader() {
     glUseProgram(shaderID);
 }
 
-Shader::setBool(const char* name, bool newValue) const {
-    glUniform1i(glGetUniformLocation(shaderID, name), (int)value);
+void Shader::setBool(const char* name, bool newValue) const {
+    glUniform1i(glGetUniformLocation(shaderID, name), (int)newValue);
 }
 
-Shader::setInt(const char* name, int value) const {
+void Shader::setInt(const char* name, int newValue) const {
     glUniform1i(glGetUniformLocation(shaderID, name), newValue);
 }
 
-Shader::setFloat(const char* name, float newValue) const {
+void Shader::setFloat(const char* name, float newValue) const {
     glUniform1f(glGetUniformLocation(shaderID, name), newValue);
 }
 
-Shader::setMat4(const char* name, glm::mat4 matrix) const {
+void Shader::setMat4(const char* name, glm::mat4 matrix) const {
     glUniformMatrix4fv(glGetUniformLocation(shaderID, name), 1, GL_FALSE, glm::value_ptr(matrix));
 }
