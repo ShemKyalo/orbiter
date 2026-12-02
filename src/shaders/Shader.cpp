@@ -4,7 +4,7 @@
 #include <sstream>
 #include <iostream>
 
-#include "shaders/shader.h"
+#include "shader.h"
 
 Shader::Shader() {
     shaderID = glCreateProgram();

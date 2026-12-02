@@ -251,7 +251,7 @@
 				2
 			],
 			"compileGroupIndex" : 0,
-			"path" : "src/Shader.cpp",
+			"path" : "src/shaders/Shader.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{

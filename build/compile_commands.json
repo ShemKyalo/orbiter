@@ -7,9 +7,9 @@
 },
 {
   "directory": "C:/dev/astrosim/Orbiter/build",
-  "command": "\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -DGLFW_DLL -external:IC:\\dev\\astrosim\\Orbiter\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Orbiter.dir\\src\\Shader.cpp.obj /FdCMakeFiles\\Orbiter.dir\\ /FS -c C:\\dev\\astrosim\\Orbiter\\src\\Shader.cpp",
-  "file": "C:/dev/astrosim/Orbiter/src/Shader.cpp",
-  "output": "C:/dev/astrosim/Orbiter/build/CMakeFiles/Orbiter.dir/src/Shader.cpp.obj"
+  "command": "\"C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /TP -DGLFW_DLL -external:IC:\\dev\\astrosim\\Orbiter\\build\\vcpkg_installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Orbiter.dir\\src\\shaders\\Shader.cpp.obj /FdCMakeFiles\\Orbiter.dir\\ /FS -c C:\\dev\\astrosim\\Orbiter\\src\\shaders\\Shader.cpp",
+  "file": "C:/dev/astrosim/Orbiter/src/shaders/Shader.cpp",
+  "output": "C:/dev/astrosim/Orbiter/build/CMakeFiles/Orbiter.dir/src/shaders/Shader.cpp.obj"
 },
 {
   "directory": "C:/dev/astrosim/Orbiter/build",

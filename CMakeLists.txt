@@ -9,7 +9,7 @@ find_package(glm CONFIG REQUIRED)
 
 add_executable(Orbiter 
     src/main.cpp
-    src/Shader.cpp
+    src/shaders/Shader.cpp
     src/glad.c
     )
 

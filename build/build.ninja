@@ -60,13 +60,13 @@ build CMakeFiles\Orbiter.dir\src\main.cpp.obj: CXX_COMPILER__Orbiter_unscanned_D
   TARGET_PDB = Orbiter.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\Orbiter.dir
 
-build CMakeFiles\Orbiter.dir\src\Shader.cpp.obj: CXX_COMPILER__Orbiter_unscanned_Debug C$:\dev\astrosim\Orbiter\src\Shader.cpp || cmake_object_order_depends_target_Orbiter
+build CMakeFiles\Orbiter.dir\src\shaders\Shader.cpp.obj: CXX_COMPILER__Orbiter_unscanned_Debug C$:\dev\astrosim\Orbiter\src\shaders\Shader.cpp || cmake_object_order_depends_target_Orbiter
   CONFIG = Debug
   DEFINES = -DGLFW_DLL
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
   INCLUDES = -external:IC:\dev\astrosim\Orbiter\build\vcpkg_installed\x64-windows\include -external:W0
   OBJECT_DIR = CMakeFiles\Orbiter.dir
-  OBJECT_FILE_DIR = CMakeFiles\Orbiter.dir\src
+  OBJECT_FILE_DIR = CMakeFiles\Orbiter.dir\src\shaders
   TARGET_COMPILE_PDB = CMakeFiles\Orbiter.dir\
   TARGET_PDB = Orbiter.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\Orbiter.dir
@@ -90,7 +90,7 @@ build CMakeFiles\Orbiter.dir\src\glad.c.obj: C_COMPILER__Orbiter_unscanned_Debug
 #############################################
 # Link the executable Orbiter.exe
 
-build Orbiter.exe: CXX_EXECUTABLE_LINKER__Orbiter_Debug CMakeFiles\Orbiter.dir\src\main.cpp.obj CMakeFiles\Orbiter.dir\src\Shader.cpp.obj CMakeFiles\Orbiter.dir\src\glad.c.obj | vcpkg_installed\x64-windows\debug\lib\glfw3dll.lib vcpkg_installed\x64-windows\debug\lib\glm.lib vcpkg_installed\x64-windows\debug\lib\glad.lib
+build Orbiter.exe: CXX_EXECUTABLE_LINKER__Orbiter_Debug CMakeFiles\Orbiter.dir\src\main.cpp.obj CMakeFiles\Orbiter.dir\src\shaders\Shader.cpp.obj CMakeFiles\Orbiter.dir\src\glad.c.obj | vcpkg_installed\x64-windows\debug\lib\glfw3dll.lib vcpkg_installed\x64-windows\debug\lib\glm.lib vcpkg_installed\x64-windows\debug\lib\glad.lib
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
